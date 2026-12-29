@@ -1,0 +1,75 @@
+1. Non-substantive
+2. Non-substantive
+3. Non-substantive
+4. New: Another requirement for TypeExpr that didn't appear before.
+5. Clarification: Rename.
+6. Clarification: Rename.
+7. Clarification: Rename.
+8. Clarification: Rephrasing the same behavior.
+9. Meaning
+10. Deletion
+11. Meaning
+12. Non-substantive
+13. Summarization/shortening: Requirement explanation was shortened by removing redundant information without changing the meaning.
+14. Meaning
+15. Clarification
+16. Meaning
+17. Deletion
+18. Clarification
+19. New: Add a requirements section of "Relationship with UnionType".
+20. New: Added some new requirements about signatures transforming union type expressions.
+21. Meaning
+22. New: Added new statement about the comparison between TypeExpr and TypeAlias.
+23. Non-substantive
+24. Meaning
+25. Deletion
+26. Deletion
+27. Deletion: Some requirements of union type expressions were removed, and also some backwards compatible issue of UnionType.
+28. Clarification
+29. Deletion: Removed an irrelevant example.
+30. New
+31. Typo
+32. Non-substantive: Metadata updates are not interesting.
+33. Meaning
+34. Clarification: The wording of the previous version was not clear enough, so the new version clarifies it. No meaning changed.
+35. Clarification: Rename.
+36. Clarification: Rename.
+37. Meaning
+38. Clarification: Requirement's meaning didn't change at all, but a lot of wording and explanation clarification were made.
+39. Clarification: Rename.
+40. Clarification: Requirement's meaning didn't change at all, but a lot of wording and explanation clarification were made.
+41. Clarification: Many renames, sections shortening, and wording changes, but the whole meaning remained the same.
+42. Meaning
+43. Clarification: Some wording changes and rename, but no meaning changed.
+44. Clarification
+45. Non-substantive
+46. Clarification
+47. Non-substantive: Formatting changes.
+48. Non-substantive
+49. Clarification: Minor syntax change that does not affect the meaning.
+50. Typo: Was written 'typ' instead of 'typx'.
+51. Typo: Was written 'typ' instead of 'typx'.
+52. Typo: Was written 'typ' instead of 'typx'.
+53. New: Addition of an explanation how syntactic rules for type expressions are defined in the typing spec.
+54. Deletion: Removed the previously supported syntax that ``type[T]`` is a subtype of ``TypeForm[T]``.
+55. New
+56. Typo
+57. Non-substantive: Blank line added.
+58. Non-substantive: Blank line added.
+59. Non-substantive
+60. Non-substantive
+61. Meaning
+62. Mistake
+63. New: Added a new requirement that ``type[T]`` is a subtype of ``TypeForm[T]``.
+64. Deletion: Removed the explanation how to treat ``type[T]`` as a subtype of ``TypeForm[T]``.
+65. Non-substantive
+66. Non-substantive: Acknowledgements are not part of the document requirements.
+67. Non-substantive: Formatting some text as reference.
+68. Summarization/shortening: The requirement means the same, but just in a shorter formulation.
+69. Clarification: Added a title that clarifies what requirement is that.
+70. Clarification: Different wording for the same rule.
+71. Meaning
+72. Clarification: Added a short sentence that extends the explanation of the example above.
+73. Non-substantive
+74. Typo
+75. Deletion: Removed the willing of the PEP to implement a feature to the runtime type checkers regarding strings.

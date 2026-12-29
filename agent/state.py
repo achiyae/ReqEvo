@@ -38,3 +38,5 @@ class AgentState(TypedDict):
     document_popularity: Optional[Dict[str, Any]]
     document_headers: Optional[Dict[str, str]]   # headers from the latest version
     document_authors: Optional[List[str]]         # unique authors across all versions
+    reviewer: Optional[str]
+    auto_open: Optional[bool]

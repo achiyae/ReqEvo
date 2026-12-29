@@ -1,0 +1,46 @@
+1. Other: Not a requirement.
+2. Demonstration: Examples were added to help the reader.
+3. Clarification: The core meaning of the requirement did NOT changed, so this is just a clarification.
+4. Meaning
+5. Clarification: As you said, if semantics remains the same, so it should be classified as "Clarification" and not "Meaning".
+6. Clarification
+7. Clarification: Same as previous requirement.
+8. Clarification: Requirement meaning remained the same, but with rephrasing and many subtleties explained.
+9. Clarification: Added an opening statement to the next section.
+10. Clarification: The core meaning of the requirement did NOT changed, so this is just a clarification.
+11. Demonstration: Provides an example of the usage of the requirement.
+12. Clarification: The core meaning of the requirement did NOT changed, so this is just a clarification.
+13. Demonstration
+14. Clarification: The core meaning of the requirement did NOT changed, so this is just a clarification.
+15. Meaning
+16. Other: No changes at all, just formatting the code in code-blocks.
+17. New
+18. Typo
+19. Typo
+20. Meaning
+21. Meaning
+22. Summarization/shortening: The sentence were shortened by removing the redundant word "vigorously".
+23. Typo
+24. Typo: Minor grammar change.
+25. Other: No a requirement change.
+26. Meaning
+27. Generalization: The old version touched some too specific issues, while the new version generalizes it.
+28. Other: No change.
+29. Summarization/shortening: The old version was written too long for no reason.
+30. Deletion: Removal of a previously supported feature.
+31. Clarification: Wording change without influencing the meaning.
+32. Deletion: A feature was deleted in the new version.
+33. Meaning
+34. Demonstration: The main change here demonstrates a new feature (of the "alternate" keyword) that was explained above.
+35. Deletion: Removal of a previously supported feature.
+36. New
+37. Summarization/shortening: The requirement has been shortened by removing redundant part of the ``minimal`` extra that does not have any dependencies.
+38. New
+39. Meaning
+40. Clarification: The requirement clarified by rephrasing and adding a section that explains how to document some packages.
+41. Other
+42. New
+43. Other: Not a requirement.
+44. Meaning: The new version answers the section of "Open Issues" from the old version, so the entire meaning of this requirement has changed.
+45. Other: Not a requirement.
+46. Other

@@ -1,0 +1,19 @@
+1. Other: Not a requirement.
+2. Clarification
+3. Meaning
+4. Clarification
+5. Typo
+6. Typo
+7. Generalization: The new version generalizes "list items or strings" to "entries".
+8. Deletion
+9. Typo
+10. Typo
+11. Typo
+12. Typo
+13. Typo
+14. Typo
+15. Other: No diff.
+16. Typo: Minor grammatical fixes.
+17. New: The main change in this diff is the addition of the new requirement in the first section that talks about statically known entries in dynamic metadata.
+18. Typo: Removed a dot at the beginning of a sentence.
+19. Clarification

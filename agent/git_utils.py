@@ -55,7 +55,7 @@ def parse_github_url(url: str) -> Dict[str, str]:
         "file_path": file_path
     }
 
-def run_git_command(command: List[str], cwd: str) -> str:
+def run_git_command(command: List[str], cwd: str, strip: bool = True) -> str:
     result = subprocess.run(
         command, 
         cwd=cwd, 
@@ -65,7 +65,7 @@ def run_git_command(command: List[str], cwd: str) -> str:
         encoding='utf-8',
         errors='replace'
     )
-    return result.stdout.strip()
+    return result.stdout.strip() if strip else result.stdout
 
 def parse_document_headers(content: str) -> Dict[str, str]:
     headers = {}
@@ -248,7 +248,8 @@ def fetch_file_history(repo_url: str, file_path: str, branch: str = 'main') -> L
             # Get content
             show_cmd = ['git', 'show', f"{commit_hash}:{file_path}"]
             try:
-                content = run_git_command(show_cmd, temp_dir)
+                # Unstripped: edge whitespace can be a change too
+                content = run_git_command(show_cmd, temp_dir, strip=False)
                 
                 # Save to local file
                 short_hash = commit_hash[:7]
@@ -379,19 +380,3 @@ def get_git_diff_hunks(repo_path: str, old_hash: str, new_hash: str, file_path: 
     The user asked to use "diff feature that git provides". `git diff --no-index file1 file2` works even without a repo.
     """
     pass # Replaced by actual implementation below
-
-def compute_git_diff(old_file: str, new_file: str) -> str:
-    """
-    Uses git diff --no-index to compare two files.
-    """
-    cmd = ['git', 'diff', '--no-index', '--unified=3', old_file, new_file]
-    # git diff returns exit code 1 if differences found, 0 if none.
-    result = subprocess.run(
-        cmd, 
-        capture_output=True, 
-        text=True,
-        encoding='utf-8',
-        errors='replace'
-    )
-    return result.stdout
-
