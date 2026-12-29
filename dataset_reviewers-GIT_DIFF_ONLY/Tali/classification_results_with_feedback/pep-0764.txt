@@ -1,0 +1,26 @@
+1. Other: Not a requirement.
+2. Deletion: The clarification provided in the old version was found redundant, so got removed.
+3. Clarification: Minor wording change.
+4. Clarification: Minor wording change.
+5. Meaning: The `typing:type qualifier` is no more external typing term.
+6. Meaning
+7. Meaning: The old version says that "dictionaries should be used for small structured data", but the new version changes it entirely and talks about "complex dictionary structures".
+8. Generalization
+9. Clarification
+10. Meaning
+11. Meaning
+12. Other
+13. Typo: Changed "inlined" to "inline".
+14. Typo: Changed "inlined" to "inline".
+15. Typo
+16. Typo: Changed "inlined" to "inline".
+17. Typo: Changed "inlined" to "inline".
+18. New: The new version adds the option that "Inline typed dictionaries can be extended".
+19. Generalization: Useless details were removed.
+20. Meaning: Added an extension to the old feature.
+21. Typo
+22. Other: Not a requirement.
+23. Other: Not a requirement.
+24. Typo
+25. Typo
+26. Deletion

@@ -1,0 +1,20 @@
+1. Other
+2. Other
+3. Clarification: The whole requirement meaning did not change, but just a minor feature removal, so its more likely tot count as a clarification.
+4. Summarization/shortening
+5. Other: No change actually.
+6. Deletion: The new version removes all the stuff related to mechanisms that the Python standard library already has in the ABI of the interpreter.
+7. Other: No changes actually.
+8. Deletion: The new version removes entirely the section of the ABI features that all interpreters MUST handle.
+9. Deletion
+10. Generalization: The new version generalizes the same requirement by removing the coupling to the semantics of the ``sys.abi_features`` attribute.
+11. Meaning
+12. Other: No changes actually.
+13. Other: No changes actually.
+14. Summarization/shortening
+15. Other: No changes actually.
+16. Other: No changes actually.
+17. Summarization/shortening: Removed redundant note.
+18. Other: No changes actually.
+19. Deletion: Removed a full requirement of the availability of ``sys.abi_features`` attribute in the Python standard library.
+20. Other: Not a requirement.

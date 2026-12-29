@@ -13,4 +13,6 @@ def setup_new_reviewer(reviewer: str):
 
 def get_existing_reviewers():
     dataset_reviewers_dir = os.path.join(os.getcwd(), "dataset_reviewers")
+    if not os.path.exists(dataset_reviewers_dir):
+        return []
     return [p.name for p in Path(dataset_reviewers_dir).iterdir() if p.is_dir()]

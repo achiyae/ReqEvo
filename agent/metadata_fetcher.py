@@ -21,6 +21,11 @@ def find_line_range(
 
     Returns ``None`` (null) if failed to find the lines in all attempts.
     """
+    if snippet:
+        snippet = snippet.replace('\r\n', '\n')
+    if diff_text:
+        diff_text = diff_text.replace('\r\n', '\n')
+
     # Pre-rstrip lines to speed up exact search
     lines = [l.rstrip() for l in content.splitlines()] if content else []
     if not lines:
@@ -63,7 +68,8 @@ def find_line_range(
             current_sum = sum(match_count[:n])
             window_sums.append((current_sum, 0))
             for i in range(1, num_windows):
-                current_sum = current_sum - match_count[i - 1] + match_count[i + n - 1]
+                current_sum = current_sum - \
+                    match_count[i - 1] + match_count[i + n - 1]
                 window_sums.append((current_sum, i))
         else:
             # Document is shorter than the needle
@@ -104,8 +110,14 @@ def find_line_range(
         prefix = "-" if mode == "old" else "+"
         other_prefix = "+" if mode == "old" else "-"
         extracted = []
-        for line in (diff_text or "").splitlines():
-            if line.startswith("--- ") or line.startswith("+++ ") or line.startswith("@@"):
+        diff_lines = (diff_text or "").splitlines()
+        has_hunk_headers = any(line.startswith("@@") for line in diff_lines)
+        in_hunk = not has_hunk_headers
+        for line in diff_lines:
+            if line.startswith("@@"):
+                in_hunk = True
+                continue
+            if not in_hunk and line.startswith(("--- ", "+++ ")):
                 continue
             if line.startswith(other_prefix):
                 continue
@@ -166,11 +178,11 @@ def fetch_document_popularity(domain: str) -> Optional[Dict[str, Any]]:
     api_key = os.environ.get("OPENAI_API_KEY")
     if not api_key:
         return None
-        
+
     try:
         from langchain_openai import ChatOpenAI
-        llm = ChatOpenAI(temperature=0, model="gpt-4o-mini", api_key=api_key)
-        
+        llm = ChatOpenAI(model="gpt-6-luna", api_key=api_key)
+
         prompt = f"""For the requirement document/standard/protocol '{doc_name}', find if there are any document-specific popularity metrics, ratings, stars, or rankings (for example: PEP popularity surveys, RFC citation indices, community ranking/vote count, or Gist stars).
         
         If a rating, star count, or ranking exists specifically for this document (not the whole repository), return the value and the metric name.
@@ -187,15 +199,15 @@ def fetch_document_popularity(domain: str) -> Optional[Dict[str, Any]]:
             "exists": false
         }}
         Do not include markdown formatting or backticks in the response. Return raw JSON only."""
-        
+
         response = llm.invoke(prompt)
         content = response.content.strip()
-        
+
         if content.startswith("```"):
             lines = content.splitlines()
             if lines[0].startswith("```json") or lines[0].startswith("```"):
                 content = "\n".join(lines[1:-1])
-        
+
         data = json.loads(content)
         if data.get("exists") and data.get("metric_name") and data.get("value"):
             return {
@@ -215,19 +227,20 @@ def fetch_author_jobs(authors: List[str], domain: str) -> Dict[str, str]:
     """
     if not authors:
         return {}
-    unique_authors = list(set(a for a in authors if a and a not in ("Cached", "Unknown")))
+    unique_authors = list(
+        set(a for a in authors if a and a not in ("Cached", "Unknown")))
     if not unique_authors:
         return {}
-        
+
     doc_name = get_clean_doc_name(domain)
     api_key = os.environ.get("OPENAI_API_KEY")
     if not api_key:
         return {author: "Contributor" for author in unique_authors}
-        
+
     try:
         from langchain_openai import ChatOpenAI
-        llm = ChatOpenAI(temperature=0, model="gpt-4o-mini", api_key=api_key)
-        
+        llm = ChatOpenAI(model="gpt-6-luna", api_key=api_key)
+
         authors_str = ", ".join(unique_authors)
         prompt = f"""For the project or document '{doc_name}', identify the job title, professional role, or affiliation for each of the following contributors/authors:
 {authors_str}
@@ -237,12 +250,12 @@ Return ONLY raw JSON. Do not wrap in markdown or backticks."""
 
         response = llm.invoke(prompt)
         content = response.content.strip()
-        
+
         if content.startswith("```"):
             lines = content.splitlines()
             if lines[0].startswith("```json") or lines[0].startswith("```"):
                 content = "\n".join(lines[1:-1])
-        
+
         jobs = json.loads(content)
         # Ensure all requested authors have an entry
         for author in unique_authors:
@@ -252,7 +265,6 @@ Return ONLY raw JSON. Do not wrap in markdown or backticks."""
     except Exception as e:
         print(f"Error fetching author jobs: {e}")
         return {author: "Contributor" for author in unique_authors}
-
 
 
 def extract_reason_type(diff):

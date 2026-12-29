@@ -1,0 +1,23 @@
+1. Typo
+2. Summarization/shortening: The new requirement does not mention the option of bindings for other Python implementations such as PyPy.
+3. Clarification: Rephrasing the same requirement.
+4. Clarification
+5. Mistake: Correction that says that it's not just a namespace, but a package.
+6. Clarification: The new version clarifies the "type" of each item - class/func.
+7. Typo
+8. Other: Blank line is not a requirements change.
+9. Other: Blank line is not a requirements change.
+10. Other: Blank line is not a requirements change.
+11. Other: Blank line is not a requirements change.
+12. Clarification
+13. Clarification
+14. Clarification: The meaning of the requirement did not change, but just extended a little bit by supporting another module.
+15. Clarification: The meaning of the requirement did not change, but just extended a little bit with another module.
+16. New: Many new paragraphs were added in the new version.
+17. Other
+18. Meaning
+19. Meaning
+20. Generalization: Old version's wording was too specific for future steps, but the ne version generalized it leaving more space for future changes.
+21. Deletion: The requirement of future deprecation was entirely removed.
+22. Other
+23. Other: Not a requirement.

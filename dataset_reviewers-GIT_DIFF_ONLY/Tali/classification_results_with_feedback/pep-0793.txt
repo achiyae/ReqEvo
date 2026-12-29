@@ -1,0 +1,25 @@
+1. Other: Not a requirement.
+2. Meaning
+3. New
+4. New: New requirement of PyModuleDef is added.
+5. Meaning
+6. New
+7. Meaning
+8. Clarification: The new version clarifies the relevance of the following paragraphs.
+9. Clarification
+10. Mistake: The prior wording was a bit mistaken so a minor fix is added, and also the fix of referencing your_module_def with &.
+11. Meaning
+12. Clarification: The new version adds a clarification where the example below comes from.
+13. Meaning
+14. Meaning
+15. Meaning
+16. Clarification: Adding the "const" to the function signature is a clarification, and the note below too.
+17. Clarification: The new version provide notes and clarifications of an existing requirement.
+18. Meaning
+19. Meaning
+20. Meaning
+21. Meaning
+22. Deletion
+23. New
+24. Other
+25. Other: Not a requirement.
