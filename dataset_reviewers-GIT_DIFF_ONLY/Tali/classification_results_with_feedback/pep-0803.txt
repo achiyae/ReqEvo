@@ -1,0 +1,47 @@
+1. Other: Not interesting discussion status.
+2. Other: Not interesting file date.
+3. Clarification: Usage clarification of the API.
+4. Meaning
+5. Meaning
+6. Typo
+7. Meaning
+8. Meaning
+9. New: The new version mentions at first the "forward compatibility" issue.
+10. Clarification: Rephrasing the same meaning.
+11. Meaning: The meaning was totally changed - from keep the previous ABI to implementing a new one.
+12. Meaning
+13. Meaning
+14. Clarification
+15. Clarification
+16. Clarification
+17. Meaning: This is an extension of the already existing requirement.
+18. Demonstration: Syntax example.
+19. Demonstration: Syntax example.
+20. New
+21. New
+22. New
+23. New: The requirement is provided with new GIL tag categories.
+24. Other: Not a requirement.
+25. New
+26. Summarization/shortening
+27. New
+28. Typo
+29. Typo
+30. Clarification: Adding a name to clarify.
+31. New
+32. Clarification: The meaning of the requirement is unchanged, but extended with API types and macros.
+33. New
+34. Clarification: Same meaning, but more accurate explanation.
+35. Meaning
+36. Clarification: Same meaning, but more accurate explanation.
+37. Meaning: The requirement in the new version is talking about the same one from the old version, but defines it with different behavior.
+38. Clarification: The diff meaning you provided is absolutely right, but the final classification is wrong - should be "Clarification".
+39. Typo
+40. Clarification: The meaning unchanged, but the new version reformatted the list-table into a table and has added more explanations about it.
+41. Meaning
+42. Deletion: Some parts of the requirement were removed.
+43. Typo
+44. New
+45. Other
+46. Other
+47. Typo

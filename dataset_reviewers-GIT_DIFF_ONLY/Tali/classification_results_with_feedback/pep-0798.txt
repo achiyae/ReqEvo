@@ -1,0 +1,47 @@
+1. Non-substantive
+2. Typo: Removed a duplicated code sample. Also the commit name says that it's a typo.
+3. Clarification
+4. Clarification: Adds extra explanation.
+5. Clarification
+6. Clarification: Added a clarifying syntax alternative, but it's not a example and no meaning change.
+7. Non-substantive: Formatting into code blocks.
+8. Non-substantive: Supporting comment for giving motivation for the document is not a document requirement, therefore useless for requirements analysis.
+9. Clarification
+10. Clarification: The requirement had been rephrased, and finally given a willing to revisit it in the future.
+11. Non-substantive: A minor wording change with no effect on meaning or functionality.
+12. Typo
+13. Clarification
+14. Typo
+15. New
+16. Typo
+17. Non-substantive
+18. Non-substantive: Minor formatting change.
+19. Non-substantive: Capitalization change, while both options are grammatically correct.
+20. New
+21. Non-substantive
+22. Clarification
+23. Summarization/shortening
+24. Non-substantive
+25. Non-substantive: Editorial label change.
+26. Non-substantive: Editorial label change.
+27. Clarification
+28. Non-substantive: Editorial label change.
+29. Non-substantive: Editorial label change.
+30. Non-substantive: Editorial label change.
+31. Non-substantive: Editorial label change.
+32. Non-substantive: Editorial label change.
+33. Summarization/shortening
+34. Non-substantive: Editorial label change.
+35. Non-substantive: Editorial label change.
+36. Clarification: Unchanged meaning, but clearer wording.
+37. Clarification
+38. Clarification
+39. Non-substantive
+40. Typo
+41. Meaning
+42. Summarization/shortening
+43. Meaning: This change in the example does not stand for correcting a mistake, but because this document version provides other syntax for this matter, by such changes the requirement.
+44. Meaning
+45. Meaning
+46. Clarification
+47. Clarification: The requirement changes its wording, but the meaning remains the same after all.

@@ -1,0 +1,79 @@
+1. New: A lot of totally new requirements.
+2. Meaning
+3. Meaning
+4. Meaning
+5. Meaning
+6. New
+7. Meaning
+8. Meaning
+9. Clarification
+10. Summarization/shortening
+11. Deletion
+12. Non-substantive
+13. Non-substantive
+14. New: Adding new requirements instead of previously written TODOs.
+15. Meaning
+16. Meaning
+17. New: Addition of new requirement to the Dependency Group semantics.
+18. Meaning
+19. New
+20. Mistake: Fixes a mistake that the names were not normalized before and thus similar names had been considered different.
+21. Mistake: Should have been normalized before.
+22. Mistake: Should have been normalized before.
+23. Meaning
+24. Deletion
+25. Demonstration
+26. Non-substantive: Mentions some text as reference.
+27. New
+28. Typo: Capitalization.
+29. Typo
+30. Typo
+31. Non-substantive
+32. Non-substantive
+33. Typo: Capitalization.
+34. Typo
+35. Generalization: Requirement's meaning remains unchanged, but the wording generalizes the tools that were defined explicitly in the previous version.
+36. Clarification
+37. Non-substantive: Formatting with space added.
+38. Clarification: 'include' changed to 'include-group' to clarify its purpose, but no meaning changed.
+39. Clarification: 'include' changed to 'include-group' to clarify its purpose, but no meaning changed.
+40. Clarification: 'include' changed to 'include-group' to clarify its purpose, but no meaning changed.
+41. Clarification: 'include' changed to 'include-group' to clarify its purpose, but no meaning changed.
+42. Clarification: 'include' changed to 'include-group' to clarify its purpose, but no meaning changed.
+43. Clarification: 'include' changed to 'include-group' to clarify its purpose, but no meaning changed.
+44. Clarification
+45. New
+46. Clarification: Clarifies the amount of the features. No significant meaning changed.
+47. New: Addition of a sub-requirement to a full requirement.
+48. New: Addition of another requirement of the 'project' table.
+49. New
+50. New
+51. New: Added a new subsection 'Linters and Validators may be stricter' under Validation and Compatibility
+52. New
+53. New: Explained some new requirements regarding of Packages which are Repackaged.
+54. New
+55. New
+56. Clarification
+57. New
+58. Clarification
+59. Meaning
+60. Deletion: Some sub-requirement were removed.
+61. Deletion: Removed a paragraph that talks about the 'project' table modifications, so this requirement was deleted.
+62. Deletion
+63. Meaning
+64. Non-substantive
+65. Meaning
+66. Deletion
+67. Deletion
+68. New
+69. Deletion
+70. New
+71. Non-substantive
+72. Clarification: Clarifies the amount of the features. No significant meaning changed.
+73. Deletion: Removed a sub-requirement.
+74. Typo
+75. Clarification
+76. Typo
+77. Non-substantive
+78. Non-substantive
+79. Non-substantive

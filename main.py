@@ -38,6 +38,26 @@ def route_feedback(state: AgentState):
         print(f"--- Rerouting for Re-analysis (Action: {action}) ---")
         return "analyze"
 
+
+def has_diff_feedback(state: AgentState, feedback: Any) -> bool:
+    if not isinstance(feedback, dict):
+        return False
+
+    return any(
+        feedback.get(f"{field}_{diff.get('diff_id')}")
+        for diff in state.get("diffs", [])
+        for field in ("reason", "explanation")
+    )
+
+
+def needs_analysis(state: AgentState, feedback: Any) -> bool:
+    """Whether feedback or changes restored from an old state await analysis."""
+    return has_diff_feedback(state, feedback) or any(
+        diff.get("reason_type") == "Pending Analysis"
+        for diff in state.get("diffs", [])
+    )
+
+
 def build_graph():
     workflow = StateGraph(AgentState)
     
@@ -71,8 +91,14 @@ def build_graph():
 
 def load_existing_state(name: str, reviewer: str) -> Dict[str, Any]:
     """Loads state from an existing pickle file, falling back to 'AI' if not found."""
+    clean_name = os.path.splitext(name)[0]
+    for prefix in ("final_report_", "report_", "output_"):
+        if clean_name.startswith(prefix):
+            clean_name = clean_name[len(prefix):]
+            break
+
     states_dir = os.path.join(os.getcwd(), "dataset_reviewers", reviewer, "states")
-    filename = f"{name}.pkl"
+    filename = f"{clean_name}.pkl"
     filepath = os.path.join(states_dir, filename)
     
     if os.path.exists(filepath):
@@ -81,28 +107,30 @@ def load_existing_state(name: str, reviewer: str) -> Dict[str, Any]:
 
     if reviewer.lower() != 'ai':
         ai_states_dir = os.path.join(os.getcwd(), "dataset_reviewers", "AI", "states")
-        ai_filename = f"{name}.pkl"
+        ai_filename = f"{clean_name}.pkl"
         ai_filepath = os.path.join(ai_states_dir, ai_filename)
 
         if os.path.exists(ai_filepath):
-            print(f"Document '{name}' not found for reviewer '{reviewer}', but found in 'AI'. Copying files...")
-            
-            safe_name = os.path.splitext(ai_filename)[0]
+            print(f"Document '{clean_name}' not found for reviewer '{reviewer}', but found in 'AI'. Copying files...")
             
             dest_states_dir = os.path.join(os.getcwd(), "dataset_reviewers", reviewer, "states")
             dest_outputs_dir = os.path.join(os.getcwd(), "dataset_reviewers", reviewer, "outputs")
             dest_reports_dir = os.path.join(os.getcwd(), "dataset_reviewers", reviewer, "reports")
+            dest_final_reports_dir = os.path.join(os.getcwd(), "dataset_reviewers", reviewer, "final_reports")
             
             os.makedirs(dest_states_dir, exist_ok=True)
             os.makedirs(dest_outputs_dir, exist_ok=True)
             os.makedirs(dest_reports_dir, exist_ok=True)
+            os.makedirs(dest_final_reports_dir, exist_ok=True)
             
             files_to_copy = [
                 (ai_filepath, os.path.join(dest_states_dir, ai_filename)),
-                (os.path.join(os.getcwd(), "dataset_reviewers", "AI", "outputs", f"output_{safe_name}.json"),
-                 os.path.join(dest_outputs_dir, f"output_{safe_name}.json")),
-                (os.path.join(os.getcwd(), "dataset_reviewers", "AI", "reports", f"report_{safe_name}.html"),
-                 os.path.join(dest_reports_dir, f"report_{safe_name}.html"))
+                (os.path.join(os.getcwd(), "dataset_reviewers", "AI", "outputs", f"output_{clean_name}.json"),
+                 os.path.join(dest_outputs_dir, f"output_{clean_name}.json")),
+                (os.path.join(os.getcwd(), "dataset_reviewers", "AI", "reports", f"report_{clean_name}.html"),
+                 os.path.join(dest_reports_dir, f"report_{clean_name}.html")),
+                (os.path.join(os.getcwd(), "dataset_reviewers", "AI", "final_reports", f"final_report_{clean_name}.html"),
+                 os.path.join(dest_final_reports_dir, f"final_report_{clean_name}.html")),
             ]
                 
             for src, dst in files_to_copy:
@@ -111,8 +139,10 @@ def load_existing_state(name: str, reviewer: str) -> Dict[str, Any]:
                     print(f"  Copied {os.path.basename(src)} to {reviewer}'s subdirectory.")
             
             filepath = os.path.join(dest_states_dir, ai_filename)
+        else:
+            raise FileNotFoundError(f"Could not find state for '{clean_name}' in '{states_dir}' or '{ai_states_dir}'")
     else:
-        raise FileNotFoundError(f"Could not find state for {name} in {states_dir}")
+        raise FileNotFoundError(f"Could not find state for '{clean_name}' in '{states_dir}'")
 
     with open(filepath, 'rb') as f:
         state = pickle.load(f)
@@ -175,7 +205,9 @@ def main():
             try:
                 state = load_existing_state(name, reviewer)
                 state['reviewer'] = reviewer
-                print(f"Resuming analysis for: {state['domain']}")
+                state['auto_open'] = True
+                state['is_final'] = False
+                print(f"Resuming analysis for: {state.get('domain', name)}")
                 break
             except Exception as e:
                 print(f"Error resuming state for '{name}': {e}")
@@ -183,7 +215,6 @@ def main():
         
         try:
             while True:
-                # ... same while loop logic ...
                 # Direct loop for review/edit
                 state.update(generate_html_node(state))
                 feedback_result = feedback_node(state)
@@ -197,7 +228,10 @@ def main():
                 
                 if action == 'finish':
                     print("\n--- Finalizing Analysis ---")
+                    if needs_analysis(state, feedback):
+                        state.update(analyze_changes_node(state))
                     state['is_final'] = True
+                    state.update(generate_json_node(state))
                     state.update(generate_html_node(state))
                     break
                 elif action == 'retry' or action == 'approve':
@@ -239,7 +273,8 @@ def main():
             "start_time": time.time(),
             "user_feedback": None,
             "is_final": False,
-            "reviewer": reviewer
+            "reviewer": reviewer,
+            "auto_open": True,
         }
 
         # We can't use the compiled LangGraph directly if we need the custom loop with 'finish'
@@ -263,7 +298,10 @@ def main():
             
             if action == 'finish':
                 print("\n--- Finalizing Analysis ---")
+                if needs_analysis(state, feedback):
+                    state.update(analyze_changes_node(state))
                 state['is_final'] = True
+                state.update(generate_json_node(state))
                 state.update(generate_html_node(state))
                 break
             elif action == 'retry':

@@ -1,0 +1,52 @@
+1. Other: Not a requirement.
+2. Generalization: Old requirement version describes some redundant details that were generalized in the new version.
+3. New
+4. Meaning
+5. Meaning
+6. Clarification: The requirements here were clarified, but no meaning changed.
+7. Clarification: No meaning changed, but just a function rename clarification.
+8. Clarification: No meaning changed, but just a function rename clarification.
+9. Clarification: No meaning changed, but just a function rename clarification.
+10. Demonstration
+11. Meaning
+12. Clarification: The meaning doesn't change, but just a syntax clarification.
+13. Clarification: Explains the same requirement more detailed.
+14. Clarification: The meaning doesn't change, but just a syntax clarification.
+15. Demonstration: Provided new examples.
+16. Clarification: Provided more use cases of this requirement.
+17. Meaning
+18. Meaning: Extension of the requirement functionality.
+19. Clarification
+20. New: It adds a new behavior supported by python interpreters.
+21. New: New requirement.
+22. Clarification: The requirement remains the same, just clarified the change of a function name.
+23. Meaning
+24. Meaning: Addition to the existing requirement - "or channel or other cross-interpreter communication mechanism."
+25. Meaning
+26. Clarification: Rephrasing of the same requirement meaning.
+27. New
+28. New: A requirement was deleted and another entirely different were added, so the bottom line is that there is a new requirement here.
+29. Clarification: No meaning changed, but just a function rename clarification.
+30. New: A new "Poisoning channels" section were added.
+31. Meaning
+32. New
+33. New
+34. Meaning: The meaning change here is not due to the rename of "run" into "exec", but due to the removal of the "Make everything shareable through serialization" part.
+35. Clarification: No meaning changed, but just a function rename clarification.
+36. New: The explanation is right, but the classification wrong. If the extension of an existing requirement bring some new capabilities, so each capability is a feature and a requirement by itself.
+37. Summarization/shortening
+38. Clarification: No meaning changed, but just a function rename clarification.
+39. Clarification: No meaning changed, but just a function rename clarification.
+40. Clarification: No meaning changed, but just a function rename clarification.
+41. Meaning
+42. Clarification: No meaning changed, but just a function rename clarification.
+43. Clarification: No meaning changed, but just a function rename clarification.
+44. Clarification: No meaning changed, but just a function rename clarification.
+45. Clarification: There are both typo as you mentioned and a clarification by replacing "private" with "internal". The most significant change is the clarification, so categorize it with that.
+46. Meaning
+47. Other: References, not a requirement.
+48. Other
+49. Other: Not a requirement.
+50. Typo
+51. Typo
+52. Other: Not a requirement.

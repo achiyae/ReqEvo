@@ -1,0 +1,47 @@
+1. New
+2. Typo
+3. Typo: Minor syntactic change - Nuget to NuGet.
+4. Summarization/Shortening: Because a redundant part of a requirement was removed, and not an entire requirement.
+5. Meaning: It is a rule change - py run command no longer exists, and py exec implements this behavior instead.
+6. Mistake: This is not a deletion of an entire requirement, but a mistake correction.
+7. New
+8. Clarification
+9. Meaning: It talk about the same requirement, but extended and implemented differently.
+10. Meaning
+11. New
+12. Meaning: The diff consists of 2 parts, the first is just a clarification, and the second is meaning (because this is a perfect example of an existing requirement change). Meaning is stronger, so its more important to mention is rather than a minor clarification.
+13. Clarification
+14. Summarization/Shortening: It's a combination of 2 rows into one, but keeping the meaning and the wording absolutely similar.
+15. Clarification
+16. Clarification
+17. Clarification
+18. New
+19. Meaning
+20. New
+21. New
+22. Typo
+23. Clarification: Requirement's meaning remains unchanged, but the wording was extended to clarify more details.
+24. Meaning: The change is about the same requirement/feature, but with absolutely different implementation.
+25. New
+26. Clarification
+27. Clarification
+28. Clarification: There were no typos, so nothing to fix in this matter. The change is about rephrasing the same requirement.
+29. Typo
+30. New
+31. Deletion
+32. New
+33. New
+34. Summarization/Shortening: An example was removed, so its an explanation shortening.
+35. Clarification: Previous version was not more specific than the new one, just rephrasing and some clarifications.
+36. Clarification: The meaning of the requirement is entirely kept.
+37. Clarification: Clarified uninstall purge semantics.
+38. Typo: Just a little word "the" was added, no meaning changed at all!
+39. Clarification
+40. Demonstration
+41. Generalization
+42. Clarification: The requirement is rephrased by being split into 2 shorter sentences instead of a long one.
+43. New
+44. New
+45. Deletion
+46. Other: Not a requirement.
+47. Other: Not a requirement.

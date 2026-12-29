@@ -1,0 +1,61 @@
+1. Non-substantive
+2. Non-substantive
+3. Clarification: Two very minor wording changes that don't affect the meaning at all.
+4. Meaning
+5. Non-substantive: No typo here, just line break in other place.
+6. Non-substantive: Formatting change in line breaks.
+7. New: Added a requirement that PSF member cannot be members of Packaging Council.
+8. Clarification
+9. Meaning
+10. Clarification: Rename of the "Packaging community" to "voting members".
+11. Generalization
+12. Non-substantive: Removed a redundant space.
+13. Typo
+14. Meaning
+15. Meaning
+16. Non-substantive
+17. Non-substantive
+18. Non-substantive
+19. Clarification
+20. Clarification: Given a numeration for different appendices.
+21. New: Added a new appendix.
+22. Meaning
+23. Non-substantive: Title clarification is not part of the document requirements.
+24. Typo
+25. New
+26. Clarification: There is a minor typo fix, but the most important changes here are the clarification of what "core team" and the explicit meaning of "PSF".
+27. New: Added a new requirement the upgraded the previous ones - if the Packaging Council cannot come to a decision.
+28. Meaning
+29. New: Added a new section of Elector eligibility.
+30. Meaning
+31. Generalization: The new version gives more freedom to the frequency that the Packaging Council should meet. Achieved this by giving "twice a month" as an example instead of a statement.
+32. Deletion
+33. Non-substantive
+34. Non-substantive
+35. Meaning
+36. New: Added an alignment rule: off-cycle Packaging Council elections will serve until the next regular election for their cohort, aligning term timing with PSF Board elections (e.g., initial Council election), thereby changing how term end dates are determined for those members.
+37. Clarification: Wording updates without meaning changes.
+38. Generalization: The requirement is now relevant all the time, and not only "currently"/
+39. New: Added some new rules.
+40. Meaning
+41. New: Added a new rule that the PSF Board may override the Steering Council.
+42. Non-substantive
+43. Summarization/shortening
+44. Meaning
+45. Non-substantive
+46. Non-substantive
+47. New: Added a new responsibility to the Code of Conduct section.
+48. New: Added a new resolved issue that haven't been mentioned before.
+49. New: Addition of a statement is categorized as "New" and not "Meaning".
+50. Clarification: Minor requirement clarification by adding the word "likely".
+51. Non-substantive: Added a reference, but not a requirement.
+52. New
+53. Non-substantive
+54. New: The rule extended with a new statement about the responsibility of of the Software Foundation Board.
+55. New: Added a new resolved issue that haven't been mentioned before.
+56. Non-substantive
+57. Non-substantive
+58. Non-substantive: Added a reference, but not a requirement.
+59. Typo
+60. Non-substantive
+61. Non-substantive

@@ -1,0 +1,22 @@
+1. Other: Not a requirement.
+2. Meaning
+3. Clarification
+4. Clarification
+5. Clarification: Clarifies that the "Rationale" title relates to pep820.
+6. Clarification
+7. Meaning
+8. Clarification
+9. New: The new version provides some "Deprecation warnings" that weren't in the old verion.
+10. Meaning
+11. Meaning
+12. Clarification: New version provides a more clear reference rather than just a module name as in the old version.
+13. Clarification: Rename that makes the requirement more clear.
+14. Clarification: New versions gives a note that clarifies the requirement.
+15. Clarification: Rename that makes the requirement more clear.
+16. Meaning
+17. Clarification
+18. Clarification: Your explanation is right, but the classification wrong. It's indeed a CLARIFICARION of API constraints.
+19. Clarification: Rename that makes the requirement more clear.
+20. Meaning: The new version has API brakes, therefore it adds deprecation warnings and changes the behavior of backwards compatibility.
+21. Meaning
+22. Other: Not a requirement.
